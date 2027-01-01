@@ -1,25 +1,33 @@
-# Abdallah Abdelmonem Ibrahim
+<p align="center">
+  <img src="assets/header.svg" width="100%" alt="Abdallah Abdelmonem Ibrahim — Computer Engineering, Applied AI and Cybersecurity">
+</p>
 
-**Computer Engineering · Applied Machine Learning · Software Development**
+I build software for 3D print farms and train models to find patterns in financial data and night-sky images. I’m especially interested in how those models behave when conditions change, from noisier images to unfamiliar transaction patterns.
 
-I build software for people who need to decide what to do next. On a print farm, that might mean deciding which parts to reprint. At a bank, it might mean choosing which transactions to review first.
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=py,pytorch,sklearn,js,html,css,sqlite,git,github" width="480" alt="Python, PyTorch, scikit-learn, JavaScript, HTML, CSS, SQLite, Git and GitHub">
+</p>
 
 ## Gulf Bank Datathon 2026
 
-**Best Robust Model Award** · **2nd on the public leaderboard** · 56.9/70
+> **Best Robust Model Award** · **2nd on the public leaderboard** · 56.9/70
 
-In five hours, my two teammates and I built models for credit early warning and fraud triage. The organizers scored robustness using the lower result across two portfolios, so our models had to perform well on both.
+In five hours, my two teammates and I built models to flag early signs of credit risk and prioritize fraud reviews. The organizers scored each model on its weaker result across two portfolios.
 
 [Explore the project](https://github.com/pseudo-abdallah/gulf-bank-datathon-2026) · [Model design](https://github.com/pseudo-abdallah/gulf-bank-datathon-2026/blob/main/docs/models.md) · [Score breakdown](https://github.com/pseudo-abdallah/gulf-bank-datathon-2026/blob/main/docs/results.md)
 
 ## Selected projects
 
-| Project | What it does | Built with |
-| --- | --- | --- |
-| [**LayerOps**](https://github.com/pseudo-abdallah/LayerOps) | Runs scheduling, quality checks and billing for **three 3D print farms in Egypt**. The public demo simulates a six-printer fleet. | Python, JavaScript, SQLite |
-| [**CargoSort**](https://github.com/pseudo-abdallah/CargoSort) | Sorts customs documents across PDFs and flags missing or ambiguous pages before export. I built it for a friend, and the entire company adopted it. | Python, Tkinter, pypdf, PDFium |
-| [**AstroLearn**](https://github.com/pseudo-abdallah/Astrolearn) | Identifies stars in uploaded night-sky photos by matching patterns against local star catalogs. The prototype works offline. | Python, plate solving |
+| Project | What it does |
+| :--- | :--- |
+| [**LayerOps**](https://github.com/pseudo-abdallah/LayerOps) | Manages scheduling, quality checks and billing for **three 3D print farms in Egypt**. The public demo simulates six printers. |
+| [**StellarVision AI**](https://github.com/pseudo-abdallah/stellar-vision-ai) | Our team’s PyTorch CNN detected stars with **99.94% F1 on 300 synthetic validation images**. It missed one star, compared with 74 for the classical detector. |
+| [**AstroLearn**](https://github.com/pseudo-abdallah/Astrolearn) | Matches stars in uploaded night-sky photos against local catalogs to identify them **offline**. |
 
-## Current interests
+## Cybersecurity
 
-Computer vision, cybersecurity and testing how machine learning models perform when the data changes.
+I’m interested in defensive security, particularly network monitoring and alert triage. One question I want to explore is how to spot unusual activity in network traffic without overwhelming analysts with false alarms.
+
+## GitHub stats
+
+[![Public project statistics and language breakdown by code size](assets/stats.svg)](https://github.com/pseudo-abdallah?tab=repositories)

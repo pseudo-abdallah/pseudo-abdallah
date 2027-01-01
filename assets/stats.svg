@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="230" viewBox="0 0 960 230">
+<rect width="960" height="230" rx="18" fill="#0d1e33"/>
+<g font-family="Arial,sans-serif" fill="#cfdef2">
+<text x="36" y="55" font-size="36" font-weight="bold" fill="#f5f9ff">5</text><text x="36" y="82" font-size="18">Public projects</text>
+<text x="346" y="55" font-size="36" font-weight="bold" fill="#f5f9ff">9</text><text x="346" y="82" font-size="18">Commits across projects</text>
+<text x="656" y="55" font-size="36" font-weight="bold" fill="#f5f9ff">5</text><text x="656" y="82" font-size="18">Languages</text>
+<rect x="36" y="110" width="648.1182299297413" height="13" fill="#65e4ce"/>
+<text x="36" y="159" font-size="17" fill="#65e4ce">Python 73.0%</text>
+<rect x="684.1182299297413" y="110" width="139.84761717057043" height="13" fill="#85acff"/>
+<text x="216" y="159" font-size="17" fill="#85acff">JavaScript 15.7%</text>
+<rect x="823.9658471003117" y="110" width="61.0046889344967" height="13" fill="#c0a0ff"/>
+<text x="396" y="159" font-size="17" fill="#c0a0ff">CSS 6.9%</text>
+<rect x="884.9705360348084" y="110" width="38.184743818057676" height="13" fill="#ffc878"/>
+<text x="576" y="159" font-size="17" fill="#ffc878">HTML 4.3%</text>
+<rect x="923.1552798528661" y="110" width="0.8447201471337971" height="13" fill="#b2c6dd"/>
+<text x="756" y="159" font-size="17" fill="#b2c6dd">Other 0.1%</text>
+<text x="36" y="202" font-size="15" fill="#a4b9d2">Code by bytes · Default branch commits by all authors · Excludes forks and profile repo</text>
+</g></svg>
