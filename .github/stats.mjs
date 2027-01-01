@@ -38,37 +38,69 @@ const lines = [
   ['github-stats --languages --by-bytes', langs.join('  ·  ')]
 ];
 const prompt = '<tspan fill="#ff526e" font-weight="bold">pseudo-abdallah</tspan><tspan fill="#a0adbf">:~$ </tspan>';
-const rows = [];
+const rows = [], animations = [];
+const cell = 12, commandX = 30 + 'pseudo-abdallah:~$ '.length * cell;
+const keyMs = 55, pauseMs = 350, responseMs = 230, nextMs = 360;
+const cycle = lines.reduce((t,[cmd]) => t + pauseMs + cmd.length*keyMs + responseMs + nextMs, 6000);
+const at = ms => (100*ms/cycle).toFixed(5) + '%';
+let time = 0;
 let y = 81;
-function row(content, color, gap) {
-  rows.push(`<text x="30" y="${y}" fill="${color}" style="animation-delay:${(rows.length*.46).toFixed(2)}s">${content}</text>`);
-  y += gap;
+// Every reveal uses the same clock so later lines disappear together at restart.
+function reveal(content, ms) {
+  if (!ms) return content;
+  const id = 'show' + ms;
+  animations.push(`@keyframes ${id} { 0% { opacity:0 } ${at(ms)},100% { opacity:1 } }`);
+  return `<g style="animation-name:${id}">${content}</g>`;
 }
 for (const [command,result] of lines) {
-  row(prompt + escape(command), '#f4f7fc', 30);
+  const start = time + pauseMs, end = start + command.length*keyMs;
+  const output = end + responseMs, width = command.length * cell;
+  const id = 'type' + start;
+  // A stepped cover hides the remaining characters and carries the cursor.
+  animations.push(`@keyframes ${id} {
+    0%,${at(start)} { transform:translateX(0); animation-timing-function:steps(${command.length},end) }
+    ${at(end)} { transform:translateX(${width}px); opacity:1; animation-timing-function:step-end }
+    ${at(output)},100% { transform:translateX(${width}px); opacity:0 }
+  }`);
+  rows.push(reveal(`<text x="30" y="${y}" textLength="${commandX-30}" lengthAdjust="spacingAndGlyphs">${prompt}</text>
+<text x="${commandX}" y="${y}" fill="#f4f7fc" textLength="${width}" lengthAdjust="spacingAndGlyphs">${escape(command)}</text>
+<g class="cover" style="animation-name:${id}">
+  <rect x="${commandX}" y="${y-21}" width="${width+2}" height="27" fill="#090e17"/>
+  <rect x="${commandX}" y="${y-17}" width="11" height="21" fill="#4be3ef"/>
+</g>`, time));
+  y += 30;
+  const outputLines = [];
   const words = result.split(' ');
   let part = '';
   for (const word of words) {
     if (part.length + word.length > 77) {
-      row(escape(part), '#4be3ef', 28);
+      outputLines.push(part);
       part = '';
     }
     part += (part ? ' ' : '') + word;
   }
-  row(escape(part), '#4be3ef', 43);
+  outputLines.push(part);
+  rows.push(reveal(outputLines.map((line,i) =>
+    `<text x="30" y="${y+i*28}" fill="#4be3ef">${escape(line)}</text>`).join('\n'), output));
+  y += 43 + (outputLines.length-1)*28;
+  time = output + nextMs;
 }
-row(prompt + '<tspan class="cursor">█</tspan>', '#4be3ef', 28);
+rows.push(reveal(`<text x="30" y="${y}" fill="#4be3ef">${prompt}<tspan class="cursor">█</tspan></text>`,time));
+y += 28;
 const height = y + 34;
 const svg = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 ${height}" width="1040" height="${height}" role="img" aria-labelledby="title details">
 <title id="title">Cybersecurity interests and GitHub stats</title>
 <desc id="details">${escape(lines.map(line=>line[1]).join('. '))}</desc>
 <style>
   text { font-family: Consolas, "DejaVu Sans Mono", monospace; font-size: 20px; white-space: pre; }
-  .session text { animation: reveal .14s ease-out backwards; }
-  .cursor { animation: pulse 1.05s step-end infinite; }
-  @keyframes reveal { from { opacity: 0 } to { opacity: 1 } }
+  .cover { display:none }
+  @media (prefers-reduced-motion: no-preference) {
+    .session g { animation-duration:${cycle}ms; animation-iteration-count:infinite; animation-timing-function:step-end }
+    .cover { display:inline }
+    .cursor { animation: pulse 1.05s step-end infinite }
+  }
+  ${animations.join('\n  ')}
   @keyframes pulse { 50% { opacity: 0 } }
-  @media (prefers-reduced-motion: reduce) { .session text, .cursor { animation: none } }
 </style>
 <rect x="1" y="1" width="1038" height="${height-2}" rx="14" fill="#090e17" stroke="#344254" stroke-width="2"/>
 <path d="M1 44H1039" stroke="#344254"/>
