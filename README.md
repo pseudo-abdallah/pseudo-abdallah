@@ -1,8 +1,9 @@
 <p align="center">
   <img src="assets/header.svg" width="100%" alt="Abdallah Abdelmonem Ibrahim — Computer Engineering, Applied AI and Cybersecurity">
 </p>
+## Profile terminal
 
-I’m interested in defensive security, particularly network monitoring and alert triage. One question I want to explore is how to spot unusual activity in network traffic without overwhelming analysts with false alarms.
+[![Abdallah Abdelmonem Ibrahim — Gulf Bank Datathon award, featured projects and mission](assets/terminal.svg)](https://github.com/pseudo-abdallah?tab=repositories)
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=py,pytorch,sklearn,js,html,css,sqlite,git,github" width="480" alt="Python, PyTorch, scikit-learn, JavaScript, HTML, CSS, SQLite, Git and GitHub">
@@ -24,6 +25,3 @@ In five hours, my two teammates and I built models to flag early signs of credit
 | [**StellarVision AI**](https://github.com/pseudo-abdallah/stellar-vision-ai) | Our team’s PyTorch CNN detected stars with **99.94% F1 on 300 synthetic validation images**. It missed one star, compared with 74 for the classical detector. |
 | [**AstroLearn**](https://github.com/pseudo-abdallah/Astrolearn) | Matches stars in uploaded night-sky photos against local catalogs to identify them **offline**. |
 
-## Profile terminal
-
-[![Abdallah Abdelmonem Ibrahim — Gulf Bank Datathon award, featured projects and mission](assets/terminal.svg)](https://github.com/pseudo-abdallah?tab=repositories)
