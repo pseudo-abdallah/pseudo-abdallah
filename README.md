@@ -1,6 +1,7 @@
 <p align="center">
   <img src="assets/header.svg" width="100%" alt="Abdallah Abdelmonem Ibrahim — Computer Engineering, Applied AI and Cybersecurity">
 </p>
+
 ## Profile terminal
 
 [![Abdallah Abdelmonem Ibrahim — Gulf Bank Datathon award, featured projects and mission](assets/terminal.svg)](https://github.com/pseudo-abdallah?tab=repositories)
