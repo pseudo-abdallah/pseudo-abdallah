@@ -1,18 +1,30 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="960" height="230" viewBox="0 0 960 230">
-<rect width="960" height="230" rx="18" fill="#0d1e33"/>
-<g font-family="Arial,sans-serif" fill="#cfdef2">
-<text x="36" y="55" font-size="36" font-weight="bold" fill="#f5f9ff">5</text><text x="36" y="82" font-size="18">Public projects</text>
-<text x="346" y="55" font-size="36" font-weight="bold" fill="#f5f9ff">9</text><text x="346" y="82" font-size="18">Commits across projects</text>
-<text x="656" y="55" font-size="36" font-weight="bold" fill="#f5f9ff">5</text><text x="656" y="82" font-size="18">Languages</text>
-<rect x="36" y="110" width="648.1182299297413" height="13" fill="#65e4ce"/>
-<text x="36" y="159" font-size="17" fill="#65e4ce">Python 73.0%</text>
-<rect x="684.1182299297413" y="110" width="139.84761717057043" height="13" fill="#85acff"/>
-<text x="216" y="159" font-size="17" fill="#85acff">JavaScript 15.7%</text>
-<rect x="823.9658471003117" y="110" width="61.0046889344967" height="13" fill="#c0a0ff"/>
-<text x="396" y="159" font-size="17" fill="#c0a0ff">CSS 6.9%</text>
-<rect x="884.9705360348084" y="110" width="38.184743818057676" height="13" fill="#ffc878"/>
-<text x="576" y="159" font-size="17" fill="#ffc878">HTML 4.3%</text>
-<rect x="923.1552798528661" y="110" width="0.8447201471337971" height="13" fill="#b2c6dd"/>
-<text x="756" y="159" font-size="17" fill="#b2c6dd">Other 0.1%</text>
-<text x="36" y="202" font-size="15" fill="#a4b9d2">Code by bytes · Default branch commits by all authors · Excludes forks and profile repo</text>
-</g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 435" width="1040" height="435" role="img" aria-labelledby="title details">
+<title id="title">Cybersecurity interests and GitHub stats</title>
+<desc id="details">Defensive security / Network monitoring / Alert triage. How can I detect unusual traffic while keeping false alarms low?. 5 public projects   |   9 commits across projects   |   5 languages. Python 73.0%  ·  JavaScript 15.7%  ·  CSS 6.9%  ·  HTML 4.3%  ·  Other 0.1%</desc>
+<style>
+  text { font-family: Consolas, "DejaVu Sans Mono", monospace; font-size: 20px; white-space: pre; }
+  .session text { animation: reveal .14s ease-out backwards; }
+  .cursor { animation: pulse 1.05s step-end infinite; }
+  @keyframes reveal { from { opacity: 0 } to { opacity: 1 } }
+  @keyframes pulse { 50% { opacity: 0 } }
+  @media (prefers-reduced-motion: reduce) { .session text, .cursor { animation: none } }
+</style>
+<rect x="1" y="1" width="1038" height="433" rx="14" fill="#090e17" stroke="#344254" stroke-width="2"/>
+<path d="M1 44H1039" stroke="#344254"/>
+<circle cx="26" cy="23" r="7" fill="#ff526e"/>
+<circle cx="50" cy="23" r="7" fill="#ffc35a"/>
+<circle cx="74" cy="23" r="7" fill="#4be3ef"/>
+<text x="520" y="29" text-anchor="middle" fill="#b5c3d7" style="font-size:16px">~/profile  —  cybersecurity &amp; GitHub stats</text>
+<g class="session" xml:space="preserve">
+<text x="30" y="81" fill="#f4f7fc" style="animation-delay:0.00s"><tspan fill="#ff526e" font-weight="bold">abdallah@github</tspan><tspan fill="#a0adbf">:~$ </tspan>cat security/interests.txt</text>
+<text x="30" y="111" fill="#4be3ef" style="animation-delay:0.46s">Defensive security / Network monitoring / Alert triage</text>
+<text x="30" y="154" fill="#f4f7fc" style="animation-delay:0.92s"><tspan fill="#ff526e" font-weight="bold">abdallah@github</tspan><tspan fill="#a0adbf">:~$ </tspan>cat security/questions.txt</text>
+<text x="30" y="184" fill="#4be3ef" style="animation-delay:1.38s">How can I detect unusual traffic while keeping false alarms low?</text>
+<text x="30" y="227" fill="#f4f7fc" style="animation-delay:1.84s"><tspan fill="#ff526e" font-weight="bold">abdallah@github</tspan><tspan fill="#a0adbf">:~$ </tspan>github-stats --public --no-forks</text>
+<text x="30" y="257" fill="#4be3ef" style="animation-delay:2.30s">5 public projects   |   9 commits across projects   |   5 languages</text>
+<text x="30" y="300" fill="#f4f7fc" style="animation-delay:2.76s"><tspan fill="#ff526e" font-weight="bold">abdallah@github</tspan><tspan fill="#a0adbf">:~$ </tspan>github-stats --languages --by-bytes</text>
+<text x="30" y="330" fill="#4be3ef" style="animation-delay:3.22s">Python 73.0%  ·  JavaScript 15.7%  ·  CSS 6.9%  ·  HTML 4.3%  ·  Other 0.1%</text>
+<text x="30" y="373" fill="#4be3ef" style="animation-delay:3.68s"><tspan fill="#ff526e" font-weight="bold">abdallah@github</tspan><tspan fill="#a0adbf">:~$ </tspan><tspan class="cursor">█</tspan></text>
+</g>
+<text x="30" y="415" fill="#9bacc3" style="font-size:15px">Default branch commits by all authors · Excludes forks and the profile repository</text>
+</svg>
