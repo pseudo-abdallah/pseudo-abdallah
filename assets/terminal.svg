@@ -1,0 +1,107 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 409" width="1040" height="409" role="img" aria-labelledby="title details">
+<title id="title">Profile terminal</title>
+<desc id="details">Abdallah Abdelmonem Ibrahim / Computer Engineering / AI / Cybersecurity. Best Robust Model Award — Gulf Bank Datathon 2026. LayerOps/   StellarVision-AI/   AstroLearn/. Build intelligent systems. Secure what matters.</desc>
+<style>
+  text { font-family: Consolas, "DejaVu Sans Mono", monospace; font-size: 20px; white-space: pre; }
+  .cover, .mix { display:none }
+  @media (prefers-reduced-motion: no-preference) {
+    .session g { animation-duration:17965ms; animation-iteration-count:infinite; animation-timing-function:step-end }
+    .cover, .mix { display:inline }
+    .cursor { animation: pulse 1.05s step-end infinite }
+  }
+  @keyframes type350 {
+    0%,1.94823% { transform:translateX(0); animation-timing-function:steps(6,end) }
+    3.78514% { transform:translateX(72px); opacity:1; animation-timing-function:step-end }
+    5.06540%,100% { transform:translateX(72px); opacity:0 }
+  }
+  @keyframes show910 { 0% { opacity:0 } 5.06540%,100% { opacity:1 } }
+  @keyframes type1620 {
+    0%,9.01753% { transform:translateX(0); animation-timing-function:steps(14,end) }
+    13.30365% { transform:translateX(168px); opacity:1; animation-timing-function:step-end }
+    14.58391%,100% { transform:translateX(168px); opacity:0 }
+  }
+  @keyframes show1270 { 0% { opacity:0 } 7.06930%,100% { opacity:1 } }
+  @keyframes show2620 { 0% { opacity:0 } 14.58391%,100% { opacity:1 } }
+  @keyframes type3330 {
+    0%,18.53604% { transform:translateX(0); animation-timing-function:steps(12,end) }
+    22.20985% { transform:translateX(144px); opacity:1; animation-timing-function:step-end }
+    23.49012%,100% { transform:translateX(144px); opacity:0 }
+  }
+  @keyframes show2980 { 0% { opacity:0 } 16.58781%,100% { opacity:1 } }
+  @keyframes show4220 { 0% { opacity:0 } 23.49012%,100% { opacity:1 } }
+  @keyframes type4930 {
+    0%,27.44225% { transform:translateX(0); animation-timing-function:steps(19,end) }
+    33.25911% { transform:translateX(228px); opacity:1; animation-timing-function:step-end }
+    34.53938%,100% { transform:translateX(228px); opacity:0 }
+  }
+  @keyframes show4580 { 0% { opacity:0 } 25.49402%,100% { opacity:1 } }
+  @keyframes mix0 { 0% {opacity:0} 34.53938% {opacity:1} 35.09602%,100% {opacity:0} }
+  @keyframes mix1 { 0% {opacity:0} 35.09602% {opacity:1} 35.65266%,100% {opacity:0} }
+  @keyframes mix2 { 0% {opacity:0} 35.65266% {opacity:1} 36.20930%,100% {opacity:0} }
+  @keyframes mix3 { 0% {opacity:0} 36.20930% {opacity:1} 36.76593%,100% {opacity:0} }
+  @keyframes mix4 { 0% {opacity:0} 36.76593% {opacity:1} 37.32257%,100% {opacity:0} }
+  @keyframes mix5 { 0% {opacity:0} 37.32257% {opacity:1} 37.87921%,100% {opacity:0} }
+  @keyframes mix6 { 0% {opacity:0} 37.87921% {opacity:1} 38.43585%,100% {opacity:0} }
+  @keyframes mix7 { 0% {opacity:0} 38.43585% {opacity:1} 38.99249%,100% {opacity:0} }
+  @keyframes mix8 { 0% {opacity:0} 38.99249% {opacity:1} 39.54912%,100% {opacity:0} }
+  @keyframes mix9 { 0% {opacity:0} 39.54912% {opacity:1} 40.10576%,100% {opacity:0} }
+  @keyframes mix10 { 0% {opacity:0} 40.10576% {opacity:1} 40.66240%,100% {opacity:0} }
+  @keyframes mix11 { 0% {opacity:0} 40.66240% {opacity:1} 41.21904%,100% {opacity:0} }
+  @keyframes mix12 { 0% {opacity:0} 41.21904% {opacity:1} 41.77567%,100% {opacity:0} }
+  @keyframes mix13 { 0% {opacity:0} 41.77567% {opacity:1} 42.33231%,100% {opacity:0} }
+  @keyframes show7605 { 0% { opacity:0 } 42.33231%,100% { opacity:1 } }
+  @keyframes show7965 { 0% { opacity:0 } 44.33621%,100% { opacity:1 } }
+  @keyframes pulse { 50% { opacity: 0 } }
+</style>
+<rect x="1" y="1" width="1038" height="407" rx="14" fill="#090e17" stroke="#344254" stroke-width="2"/>
+<path d="M1 44H1039" stroke="#344254"/>
+<circle cx="26" cy="23" r="7" fill="#ff526e"/>
+<circle cx="50" cy="23" r="7" fill="#ffc35a"/>
+<circle cx="74" cy="23" r="7" fill="#4be3ef"/>
+<text x="520" y="29" text-anchor="middle" fill="#b5c3d7" style="font-size:16px">pseudo-abdallah  —  ~/profile</text>
+<g class="session" xml:space="preserve">
+<text x="30" y="81" textLength="228" lengthAdjust="spacingAndGlyphs"><tspan fill="#ff526e" font-weight="bold">pseudo-abdallah</tspan><tspan fill="#a0adbf">:~$ </tspan></text>
+<text x="258" y="81" fill="#f4f7fc" textLength="72" lengthAdjust="spacingAndGlyphs">whoami</text>
+<g class="cover" style="animation-name:type350">
+  <rect x="258" y="60" width="74" height="27" fill="#090e17"/>
+  <rect x="258" y="64" width="11" height="21" fill="#4be3ef"/>
+</g>
+<g style="animation-name:show910"><text x="30" y="111" fill="#4be3ef">Abdallah Abdelmonem Ibrahim / Computer Engineering / AI / Cybersecurity</text></g>
+<g style="animation-name:show1270"><text x="30" y="154" textLength="228" lengthAdjust="spacingAndGlyphs"><tspan fill="#ff526e" font-weight="bold">pseudo-abdallah</tspan><tspan fill="#a0adbf">:~$ </tspan></text>
+<text x="258" y="154" fill="#f4f7fc" textLength="168" lengthAdjust="spacingAndGlyphs">cat awards.txt</text>
+<g class="cover" style="animation-name:type1620">
+  <rect x="258" y="133" width="170" height="27" fill="#090e17"/>
+  <rect x="258" y="137" width="11" height="21" fill="#4be3ef"/>
+</g></g>
+<g style="animation-name:show2620"><text x="30" y="184" fill="#4be3ef">Best Robust Model Award — Gulf Bank Datathon 2026</text></g>
+<g style="animation-name:show2980"><text x="30" y="227" textLength="228" lengthAdjust="spacingAndGlyphs"><tspan fill="#ff526e" font-weight="bold">pseudo-abdallah</tspan><tspan fill="#a0adbf">:~$ </tspan></text>
+<text x="258" y="227" fill="#f4f7fc" textLength="144" lengthAdjust="spacingAndGlyphs">ls projects/</text>
+<g class="cover" style="animation-name:type3330">
+  <rect x="258" y="206" width="146" height="27" fill="#090e17"/>
+  <rect x="258" y="210" width="11" height="21" fill="#4be3ef"/>
+</g></g>
+<g style="animation-name:show4220"><text x="30" y="257" fill="#4be3ef">LayerOps/   StellarVision-AI/   AstroLearn/</text></g>
+<g style="animation-name:show4580"><text x="30" y="300" textLength="228" lengthAdjust="spacingAndGlyphs"><tspan fill="#ff526e" font-weight="bold">pseudo-abdallah</tspan><tspan fill="#a0adbf">:~$ </tspan></text>
+<text x="258" y="300" fill="#f4f7fc" textLength="228" lengthAdjust="spacingAndGlyphs">decrypt mission.enc</text>
+<g class="cover" style="animation-name:type4930">
+  <rect x="258" y="279" width="230" height="27" fill="#090e17"/>
+  <rect x="258" y="283" width="11" height="21" fill="#4be3ef"/>
+</g></g>
+<g class="mix" aria-hidden="true" style="animation-name:mix0"><text x="30" y="330" fill="#4be3ef"><tspan fill="#a0adbf">0F#*9 71+%XA0F#*9 71+%XA0F *9371+ XA0F *9371+%X</tspan></text></g>
+<g class="mix" aria-hidden="true" style="animation-name:mix1"><text x="30" y="330" fill="#4be3ef">Bui<tspan fill="#a0adbf">%3 %3F%3F%3F%3 %3F%3F%3 %3F%3F 3F%3 %3F%3F%3</tspan></text></g>
+<g class="mix" aria-hidden="true" style="animation-name:mix2"><text x="30" y="330" fill="#4be3ef">Build <tspan fill="#a0adbf">7%0*7%0*7%0 7%0*7%0* %0*7%0 7%0* %0*7%0*7</tspan></text></g>
+<g class="mix" aria-hidden="true" style="animation-name:mix3"><text x="30" y="330" fill="#4be3ef">Build inte<tspan fill="#a0adbf">*FA%13* A%13*FA% 3*FA%1 *FA% 3*FA%13*</tspan></text></g>
+<g class="mix" aria-hidden="true" style="animation-name:mix4"><text x="30" y="330" fill="#4be3ef">Build intelli<tspan fill="#a0adbf">03X* F7A9%#10 X*+F7A %#10 X*+F7A9%</tspan></text></g>
+<g class="mix" aria-hidden="true" style="animation-name:mix5"><text x="30" y="330" fill="#4be3ef">Build intelligen<tspan fill="#a0adbf">% %%%%%%%% %%%%%% %%%% %%%%%%%%</tspan></text></g>
+<g class="mix" aria-hidden="true" style="animation-name:mix6"><text x="30" y="330" fill="#4be3ef">Build intelligent sy<tspan fill="#a0adbf">7F+*X3 1#%9A7 +*X3 1#%9A7F+</tspan></text></g>
+<g class="mix" aria-hidden="true" style="animation-name:mix7"><text x="30" y="330" fill="#4be3ef">Build intelligent syste<tspan fill="#a0adbf">*31 AF*31% F*31 AF*31%AF</tspan></text></g>
+<g class="mix" aria-hidden="true" style="animation-name:mix8"><text x="30" y="330" fill="#4be3ef">Build intelligent systems.<tspan fill="#a0adbf"> %7*0%7 0%7* %7*0%7*0</tspan></text></g>
+<g class="mix" aria-hidden="true" style="animation-name:mix9"><text x="30" y="330" fill="#4be3ef">Build intelligent systems. Sec<tspan fill="#a0adbf">%F3 F3%F %F3%F3%F</tspan></text></g>
+<g class="mix" aria-hidden="true" style="animation-name:mix10"><text x="30" y="330" fill="#4be3ef">Build intelligent systems. Secure<tspan fill="#a0adbf"> 39*# 0AX%+173</tspan></text></g>
+<g class="mix" aria-hidden="true" style="animation-name:mix11"><text x="30" y="330" fill="#4be3ef">Build intelligent systems. Secure wh<tspan fill="#a0adbf">*% %*%*%*%*</tspan></text></g>
+<g class="mix" aria-hidden="true" style="animation-name:mix12"><text x="30" y="330" fill="#4be3ef">Build intelligent systems. Secure what m<tspan fill="#a0adbf">0F#*937</tspan></text></g>
+<g class="mix" aria-hidden="true" style="animation-name:mix13"><text x="30" y="330" fill="#4be3ef">Build intelligent systems. Secure what matt<tspan fill="#a0adbf">%3F%</tspan></text></g>
+<g style="animation-name:show7605"><text x="30" y="330" fill="#4be3ef">Build intelligent systems. Secure what matters.</text></g>
+<g style="animation-name:show7965"><text x="30" y="373" fill="#4be3ef"><tspan fill="#ff526e" font-weight="bold">pseudo-abdallah</tspan><tspan fill="#a0adbf">:~$ </tspan><tspan class="cursor">█</tspan></text></g>
+</g>
+</svg>

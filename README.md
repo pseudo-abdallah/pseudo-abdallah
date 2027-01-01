@@ -24,6 +24,6 @@ In five hours, my two teammates and I built models to flag early signs of credit
 | [**StellarVision AI**](https://github.com/pseudo-abdallah/stellar-vision-ai) | Our team’s PyTorch CNN detected stars with **99.94% F1 on 300 synthetic validation images**. It missed one star, compared with 74 for the classical detector. |
 | [**AstroLearn**](https://github.com/pseudo-abdallah/Astrolearn) | Matches stars in uploaded night-sky photos against local catalogs to identify them **offline**. |
 
-## Cybersecurity &amp; GitHub stats
+## Profile terminal
 
-[![Terminal showing my interests in defensive security, network monitoring and alert triage, followed by public project stats and language usage](assets/stats.svg)](https://github.com/pseudo-abdallah?tab=repositories)
+[![Abdallah Abdelmonem Ibrahim — Gulf Bank Datathon award, featured projects and mission](assets/terminal.svg)](https://github.com/pseudo-abdallah?tab=repositories)

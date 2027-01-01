@@ -1,51 +1,17 @@
-import {execFileSync} from 'node:child_process';
 import {writeFileSync} from 'node:fs';
 
-const query = `query {
-  user(login:"pseudo-abdallah") {
-    repositories(first:100, privacy:PUBLIC, ownerAffiliations:OWNER, isFork:false) {
-      pageInfo { hasNextPage }
-      nodes {
-        name
-        defaultBranchRef { target { ... on Commit { history { totalCount } } } }
-        languages(first:100) { edges { size node { name } } }
-      }
-    }
-  }
-}`;
-const {data} = JSON.parse(execFileSync('gh', ['api','graphql','-f','query='+query]));
-const repos = data.user.repositories;
-if (repos.pageInfo.hasNextPage) throw Error('Paginate the repository query before updating.');
-const projects = repos.nodes.filter(r => r.name !== 'pseudo-abdallah');
-const sizes = new Map();
-let commits = 0;
-for (const project of projects) {
-  commits += project.defaultBranchRef?.target.history.totalCount ?? 0;
-  for (const {size,node} of project.languages.edges)
-    sizes.set(node.name,(sizes.get(node.name) ?? 0) + size);
-}
-const total = [...sizes.values()].reduce((a,b)=>a+b,0);
-if (!total || !commits) throw Error('Missing public project data');
-const top = [...sizes].sort((a,b)=>b[1]-a[1]).slice(0,4);
-if (sizes.size>4) top.push(['Other',total-top.reduce((sum,[,n])=>sum+n,0)]);
 const escape = s => s.replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;');
-const langs = top.map(([name,bytes]) => name + ' ' + (100*bytes/total).toFixed(1) + '%');
 const lines = [
   ['whoami', 'Abdallah Abdelmonem Ibrahim / Computer Engineering / AI / Cybersecurity'],
   ['cat awards.txt', 'Best Robust Model Award — Gulf Bank Datathon 2026'],
   ['ls projects/', 'LayerOps/   StellarVision-AI/   AstroLearn/'],
-  ['cat security/interests.txt', 'Defensive security / Network monitoring / Alert triage'],
-  ['cat security/signals.txt', 'Failed login bursts / New devices / Unusual outbound traffic'],
-  ['github-stats --public --no-forks',
-    `${projects.length} public projects   |   ${commits} commits across projects   |   ${sizes.size} languages`],
-  ['github-stats --languages --by-bytes', langs.join('  ·  ')],
   ['decrypt mission.enc', 'Build intelligent systems. Secure what matters.', 1400]
 ];
 const prompt = '<tspan fill="#ff526e" font-weight="bold">pseudo-abdallah</tspan><tspan fill="#a0adbf">:~$ </tspan>';
 const rows = [], animations = [];
 const cell = 12, commandX = 30 + 'pseudo-abdallah:~$ '.length * cell;
 const keyMs = 55, pauseMs = 350, responseMs = 230, nextMs = 360;
-const cycle = lines.reduce((t,[cmd,,effect=0]) => t + pauseMs + cmd.length*keyMs + responseMs + nextMs + effect, 6000);
+const cycle = lines.reduce((t,[cmd,,effect=0]) => t + pauseMs + cmd.length*keyMs + responseMs + nextMs + effect, 10000);
 const at = ms => (100*ms/cycle).toFixed(5) + '%';
 let time = 0;
 let y = 81;
@@ -104,9 +70,9 @@ for (const [command,result,effect=0] of lines) {
 }
 rows.push(reveal(`<text x="30" y="${y}" fill="#4be3ef">${prompt}<tspan class="cursor">█</tspan></text>`,time));
 y += 28;
-const height = y + 34;
+const height = y + 8;
 const svg = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 ${height}" width="1040" height="${height}" role="img" aria-labelledby="title details">
-<title id="title">Cybersecurity interests and GitHub stats</title>
+<title id="title">Profile terminal</title>
 <desc id="details">${escape(lines.map(line=>line[1]).join('. '))}</desc>
 <style>
   text { font-family: Consolas, "DejaVu Sans Mono", monospace; font-size: 20px; white-space: pre; }
@@ -124,10 +90,9 @@ const svg = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 ${height}
 <circle cx="26" cy="23" r="7" fill="#ff526e"/>
 <circle cx="50" cy="23" r="7" fill="#ffc35a"/>
 <circle cx="74" cy="23" r="7" fill="#4be3ef"/>
-<text x="520" y="29" text-anchor="middle" fill="#b5c3d7" style="font-size:16px">~/profile  —  cybersecurity &amp; GitHub stats</text>
+<text x="520" y="29" text-anchor="middle" fill="#b5c3d7" style="font-size:16px">pseudo-abdallah  —  ~/profile</text>
 <g class="session" xml:space="preserve">
 ${rows.join('\n')}
 </g>
-<text x="30" y="${height-20}" fill="#9bacc3" style="font-size:15px">Default branch commits by all authors · Excludes forks and the profile repository</text>
 </svg>\n`;
-writeFileSync('assets/stats.svg',svg);
+writeFileSync('assets/terminal.svg',svg);
