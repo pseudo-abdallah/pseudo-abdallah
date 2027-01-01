@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 435" width="1040" height="435" role="img" aria-labelledby="title details">
 <title id="title">Cybersecurity interests and GitHub stats</title>
-<desc id="details">Defensive security / Network monitoring / Alert triage. How can I detect unusual traffic while keeping false alarms low?. 5 public projects   |   9 commits across projects   |   5 languages. Python 73.0%  ·  JavaScript 15.7%  ·  CSS 6.9%  ·  HTML 4.3%  ·  Other 0.1%</desc>
+<desc id="details">Defensive security / Network monitoring / Alert triage. Failed login bursts / New devices / Unusual outbound traffic. 5 public projects   |   9 commits across projects   |   5 languages. Python 73.0%  ·  JavaScript 15.7%  ·  CSS 6.9%  ·  HTML 4.3%  ·  Other 0.1%</desc>
 <style>
   text { font-family: Consolas, "DejaVu Sans Mono", monospace; font-size: 20px; white-space: pre; }
   .session text { animation: reveal .14s ease-out backwards; }
@@ -18,8 +18,8 @@
 <g class="session" xml:space="preserve">
 <text x="30" y="81" fill="#f4f7fc" style="animation-delay:0.00s"><tspan fill="#ff526e" font-weight="bold">abdallah@github</tspan><tspan fill="#a0adbf">:~$ </tspan>cat security/interests.txt</text>
 <text x="30" y="111" fill="#4be3ef" style="animation-delay:0.46s">Defensive security / Network monitoring / Alert triage</text>
-<text x="30" y="154" fill="#f4f7fc" style="animation-delay:0.92s"><tspan fill="#ff526e" font-weight="bold">abdallah@github</tspan><tspan fill="#a0adbf">:~$ </tspan>cat security/questions.txt</text>
-<text x="30" y="184" fill="#4be3ef" style="animation-delay:1.38s">How can I detect unusual traffic while keeping false alarms low?</text>
+<text x="30" y="154" fill="#f4f7fc" style="animation-delay:0.92s"><tspan fill="#ff526e" font-weight="bold">abdallah@github</tspan><tspan fill="#a0adbf">:~$ </tspan>cat security/signals.txt</text>
+<text x="30" y="184" fill="#4be3ef" style="animation-delay:1.38s">Failed login bursts / New devices / Unusual outbound traffic</text>
 <text x="30" y="227" fill="#f4f7fc" style="animation-delay:1.84s"><tspan fill="#ff526e" font-weight="bold">abdallah@github</tspan><tspan fill="#a0adbf">:~$ </tspan>github-stats --public --no-forks</text>
 <text x="30" y="257" fill="#4be3ef" style="animation-delay:2.30s">5 public projects   |   9 commits across projects   |   5 languages</text>
 <text x="30" y="300" fill="#f4f7fc" style="animation-delay:2.76s"><tspan fill="#ff526e" font-weight="bold">abdallah@github</tspan><tspan fill="#a0adbf">:~$ </tspan>github-stats --languages --by-bytes</text>

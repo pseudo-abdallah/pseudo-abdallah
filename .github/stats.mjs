@@ -32,7 +32,7 @@ const escape = s => s.replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll(
 const langs = top.map(([name,bytes]) => name + ' ' + (100*bytes/total).toFixed(1) + '%');
 const lines = [
   ['cat security/interests.txt', 'Defensive security / Network monitoring / Alert triage'],
-  ['cat security/questions.txt', 'How can I detect unusual traffic while keeping false alarms low?'],
+  ['cat security/signals.txt', 'Failed login bursts / New devices / Unusual outbound traffic'],
   ['github-stats --public --no-forks',
     `${projects.length} public projects   |   ${commits} commits across projects   |   ${sizes.size} languages`],
   ['github-stats --languages --by-bytes', langs.join('  ·  ')]
