@@ -1,45 +1,87 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 435" width="1040" height="435" role="img" aria-labelledby="title details">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 727" width="1040" height="727" role="img" aria-labelledby="title details">
 <title id="title">Cybersecurity interests and GitHub stats</title>
-<desc id="details">Defensive security / Network monitoring / Alert triage. Failed login bursts / New devices / Unusual outbound traffic. 5 public projects   |   9 commits across projects   |   5 languages. Python 73.0%  ·  JavaScript 15.7%  ·  CSS 6.9%  ·  HTML 4.3%  ·  Other 0.1%</desc>
+<desc id="details">Abdallah Abdelmonem Ibrahim / Computer Engineering / AI / Cybersecurity. Best Robust Model Award — Gulf Bank Datathon 2026. LayerOps/   StellarVision-AI/   AstroLearn/. Defensive security / Network monitoring / Alert triage. Failed login bursts / New devices / Unusual outbound traffic. 5 public projects   |   9 commits across projects   |   5 languages. Python 73.0%  ·  JavaScript 15.7%  ·  CSS 6.9%  ·  HTML 4.3%  ·  Other 0.1%. Build intelligent systems. Secure what matters.</desc>
 <style>
   text { font-family: Consolas, "DejaVu Sans Mono", monospace; font-size: 20px; white-space: pre; }
-  .cover { display:none }
+  .cover, .mix { display:none }
   @media (prefers-reduced-motion: no-preference) {
-    .session g { animation-duration:16195ms; animation-iteration-count:infinite; animation-timing-function:step-end }
-    .cover { display:inline }
+    .session g { animation-duration:24160ms; animation-iteration-count:infinite; animation-timing-function:step-end }
+    .cover, .mix { display:inline }
     .cursor { animation: pulse 1.05s step-end infinite }
   }
   @keyframes type350 {
-    0%,2.16116% { transform:translateX(0); animation-timing-function:steps(26,end) }
-    10.99105% { transform:translateX(312px); opacity:1; animation-timing-function:step-end }
-    12.41124%,100% { transform:translateX(312px); opacity:0 }
+    0%,1.44868% { transform:translateX(0); animation-timing-function:steps(6,end) }
+    2.81457% { transform:translateX(72px); opacity:1; animation-timing-function:step-end }
+    3.76656%,100% { transform:translateX(72px); opacity:0 }
   }
-  @keyframes show2010 { 0% { opacity:0 } 12.41124%,100% { opacity:1 } }
-  @keyframes type2720 {
-    0%,16.79531% { transform:translateX(0); animation-timing-function:steps(24,end) }
-    24.94597% { transform:translateX(288px); opacity:1; animation-timing-function:step-end }
-    26.36616%,100% { transform:translateX(288px); opacity:0 }
+  @keyframes show910 { 0% { opacity:0 } 3.76656%,100% { opacity:1 } }
+  @keyframes type1620 {
+    0%,6.70530% { transform:translateX(0); animation-timing-function:steps(14,end) }
+    9.89238% { transform:translateX(168px); opacity:1; animation-timing-function:step-end }
+    10.84437%,100% { transform:translateX(168px); opacity:0 }
   }
-  @keyframes show2370 { 0% { opacity:0 } 14.63415%,100% { opacity:1 } }
-  @keyframes show4270 { 0% { opacity:0 } 26.36616%,100% { opacity:1 } }
-  @keyframes type4980 {
-    0%,30.75023% { transform:translateX(0); animation-timing-function:steps(32,end) }
-    41.61778% { transform:translateX(384px); opacity:1; animation-timing-function:step-end }
-    43.03797%,100% { transform:translateX(384px); opacity:0 }
+  @keyframes show1270 { 0% { opacity:0 } 5.25662%,100% { opacity:1 } }
+  @keyframes show2620 { 0% { opacity:0 } 10.84437%,100% { opacity:1 } }
+  @keyframes type3330 {
+    0%,13.78311% { transform:translateX(0); animation-timing-function:steps(12,end) }
+    16.51490% { transform:translateX(144px); opacity:1; animation-timing-function:step-end }
+    17.46689%,100% { transform:translateX(144px); opacity:0 }
   }
-  @keyframes show4630 { 0% { opacity:0 } 28.58907%,100% { opacity:1 } }
-  @keyframes show6970 { 0% { opacity:0 } 43.03797%,100% { opacity:1 } }
-  @keyframes type7680 {
-    0%,47.42204% { transform:translateX(0); animation-timing-function:steps(35,end) }
-    59.30843% { transform:translateX(420px); opacity:1; animation-timing-function:step-end }
-    60.72862%,100% { transform:translateX(420px); opacity:0 }
+  @keyframes show2980 { 0% { opacity:0 } 12.33444%,100% { opacity:1 } }
+  @keyframes show4220 { 0% { opacity:0 } 17.46689%,100% { opacity:1 } }
+  @keyframes type4930 {
+    0%,20.40563% { transform:translateX(0); animation-timing-function:steps(26,end) }
+    26.32450% { transform:translateX(312px); opacity:1; animation-timing-function:step-end }
+    27.27649%,100% { transform:translateX(312px); opacity:0 }
   }
-  @keyframes show7330 { 0% { opacity:0 } 45.26088%,100% { opacity:1 } }
-  @keyframes show9835 { 0% { opacity:0 } 60.72862%,100% { opacity:1 } }
-  @keyframes show10195 { 0% { opacity:0 } 62.95153%,100% { opacity:1 } }
+  @keyframes show4580 { 0% { opacity:0 } 18.95695%,100% { opacity:1 } }
+  @keyframes show6590 { 0% { opacity:0 } 27.27649%,100% { opacity:1 } }
+  @keyframes type7300 {
+    0%,30.21523% { transform:translateX(0); animation-timing-function:steps(24,end) }
+    35.67881% { transform:translateX(288px); opacity:1; animation-timing-function:step-end }
+    36.63079%,100% { transform:translateX(288px); opacity:0 }
+  }
+  @keyframes show6950 { 0% { opacity:0 } 28.76656%,100% { opacity:1 } }
+  @keyframes show8850 { 0% { opacity:0 } 36.63079%,100% { opacity:1 } }
+  @keyframes type9560 {
+    0%,39.56954% { transform:translateX(0); animation-timing-function:steps(32,end) }
+    46.85430% { transform:translateX(384px); opacity:1; animation-timing-function:step-end }
+    47.80629%,100% { transform:translateX(384px); opacity:0 }
+  }
+  @keyframes show9210 { 0% { opacity:0 } 38.12086%,100% { opacity:1 } }
+  @keyframes show11550 { 0% { opacity:0 } 47.80629%,100% { opacity:1 } }
+  @keyframes type12260 {
+    0%,50.74503% { transform:translateX(0); animation-timing-function:steps(35,end) }
+    58.71275% { transform:translateX(420px); opacity:1; animation-timing-function:step-end }
+    59.66474%,100% { transform:translateX(420px); opacity:0 }
+  }
+  @keyframes show11910 { 0% { opacity:0 } 49.29636%,100% { opacity:1 } }
+  @keyframes show14415 { 0% { opacity:0 } 59.66474%,100% { opacity:1 } }
+  @keyframes type15125 {
+    0%,62.60348% { transform:translateX(0); animation-timing-function:steps(19,end) }
+    66.92881% { transform:translateX(228px); opacity:1; animation-timing-function:step-end }
+    67.88079%,100% { transform:translateX(228px); opacity:0 }
+  }
+  @keyframes show14775 { 0% { opacity:0 } 61.15480%,100% { opacity:1 } }
+  @keyframes mix0 { 0% {opacity:0} 67.88079% {opacity:1} 68.29470%,100% {opacity:0} }
+  @keyframes mix1 { 0% {opacity:0} 68.29470% {opacity:1} 68.70861%,100% {opacity:0} }
+  @keyframes mix2 { 0% {opacity:0} 68.70861% {opacity:1} 69.12252%,100% {opacity:0} }
+  @keyframes mix3 { 0% {opacity:0} 69.12252% {opacity:1} 69.53642%,100% {opacity:0} }
+  @keyframes mix4 { 0% {opacity:0} 69.53642% {opacity:1} 69.95033%,100% {opacity:0} }
+  @keyframes mix5 { 0% {opacity:0} 69.95033% {opacity:1} 70.36424%,100% {opacity:0} }
+  @keyframes mix6 { 0% {opacity:0} 70.36424% {opacity:1} 70.77815%,100% {opacity:0} }
+  @keyframes mix7 { 0% {opacity:0} 70.77815% {opacity:1} 71.19205%,100% {opacity:0} }
+  @keyframes mix8 { 0% {opacity:0} 71.19205% {opacity:1} 71.60596%,100% {opacity:0} }
+  @keyframes mix9 { 0% {opacity:0} 71.60596% {opacity:1} 72.01987%,100% {opacity:0} }
+  @keyframes mix10 { 0% {opacity:0} 72.01987% {opacity:1} 72.43377%,100% {opacity:0} }
+  @keyframes mix11 { 0% {opacity:0} 72.43377% {opacity:1} 72.84768%,100% {opacity:0} }
+  @keyframes mix12 { 0% {opacity:0} 72.84768% {opacity:1} 73.26159%,100% {opacity:0} }
+  @keyframes mix13 { 0% {opacity:0} 73.26159% {opacity:1} 73.67550%,100% {opacity:0} }
+  @keyframes show17800 { 0% { opacity:0 } 73.67550%,100% { opacity:1 } }
+  @keyframes show18160 { 0% { opacity:0 } 75.16556%,100% { opacity:1 } }
   @keyframes pulse { 50% { opacity: 0 } }
 </style>
-<rect x="1" y="1" width="1038" height="433" rx="14" fill="#090e17" stroke="#344254" stroke-width="2"/>
+<rect x="1" y="1" width="1038" height="725" rx="14" fill="#090e17" stroke="#344254" stroke-width="2"/>
 <path d="M1 44H1039" stroke="#344254"/>
 <circle cx="26" cy="23" r="7" fill="#ff526e"/>
 <circle cx="50" cy="23" r="7" fill="#ffc35a"/>
@@ -47,34 +89,76 @@
 <text x="520" y="29" text-anchor="middle" fill="#b5c3d7" style="font-size:16px">~/profile  —  cybersecurity &amp; GitHub stats</text>
 <g class="session" xml:space="preserve">
 <text x="30" y="81" textLength="228" lengthAdjust="spacingAndGlyphs"><tspan fill="#ff526e" font-weight="bold">pseudo-abdallah</tspan><tspan fill="#a0adbf">:~$ </tspan></text>
-<text x="258" y="81" fill="#f4f7fc" textLength="312" lengthAdjust="spacingAndGlyphs">cat security/interests.txt</text>
+<text x="258" y="81" fill="#f4f7fc" textLength="72" lengthAdjust="spacingAndGlyphs">whoami</text>
 <g class="cover" style="animation-name:type350">
-  <rect x="258" y="60" width="314" height="27" fill="#090e17"/>
+  <rect x="258" y="60" width="74" height="27" fill="#090e17"/>
   <rect x="258" y="64" width="11" height="21" fill="#4be3ef"/>
 </g>
-<g style="animation-name:show2010"><text x="30" y="111" fill="#4be3ef">Defensive security / Network monitoring / Alert triage</text></g>
-<g style="animation-name:show2370"><text x="30" y="154" textLength="228" lengthAdjust="spacingAndGlyphs"><tspan fill="#ff526e" font-weight="bold">pseudo-abdallah</tspan><tspan fill="#a0adbf">:~$ </tspan></text>
-<text x="258" y="154" fill="#f4f7fc" textLength="288" lengthAdjust="spacingAndGlyphs">cat security/signals.txt</text>
-<g class="cover" style="animation-name:type2720">
-  <rect x="258" y="133" width="290" height="27" fill="#090e17"/>
+<g style="animation-name:show910"><text x="30" y="111" fill="#4be3ef">Abdallah Abdelmonem Ibrahim / Computer Engineering / AI / Cybersecurity</text></g>
+<g style="animation-name:show1270"><text x="30" y="154" textLength="228" lengthAdjust="spacingAndGlyphs"><tspan fill="#ff526e" font-weight="bold">pseudo-abdallah</tspan><tspan fill="#a0adbf">:~$ </tspan></text>
+<text x="258" y="154" fill="#f4f7fc" textLength="168" lengthAdjust="spacingAndGlyphs">cat awards.txt</text>
+<g class="cover" style="animation-name:type1620">
+  <rect x="258" y="133" width="170" height="27" fill="#090e17"/>
   <rect x="258" y="137" width="11" height="21" fill="#4be3ef"/>
 </g></g>
-<g style="animation-name:show4270"><text x="30" y="184" fill="#4be3ef">Failed login bursts / New devices / Unusual outbound traffic</text></g>
-<g style="animation-name:show4630"><text x="30" y="227" textLength="228" lengthAdjust="spacingAndGlyphs"><tspan fill="#ff526e" font-weight="bold">pseudo-abdallah</tspan><tspan fill="#a0adbf">:~$ </tspan></text>
-<text x="258" y="227" fill="#f4f7fc" textLength="384" lengthAdjust="spacingAndGlyphs">github-stats --public --no-forks</text>
-<g class="cover" style="animation-name:type4980">
-  <rect x="258" y="206" width="386" height="27" fill="#090e17"/>
+<g style="animation-name:show2620"><text x="30" y="184" fill="#4be3ef">Best Robust Model Award — Gulf Bank Datathon 2026</text></g>
+<g style="animation-name:show2980"><text x="30" y="227" textLength="228" lengthAdjust="spacingAndGlyphs"><tspan fill="#ff526e" font-weight="bold">pseudo-abdallah</tspan><tspan fill="#a0adbf">:~$ </tspan></text>
+<text x="258" y="227" fill="#f4f7fc" textLength="144" lengthAdjust="spacingAndGlyphs">ls projects/</text>
+<g class="cover" style="animation-name:type3330">
+  <rect x="258" y="206" width="146" height="27" fill="#090e17"/>
   <rect x="258" y="210" width="11" height="21" fill="#4be3ef"/>
 </g></g>
-<g style="animation-name:show6970"><text x="30" y="257" fill="#4be3ef">5 public projects   |   9 commits across projects   |   5 languages</text></g>
-<g style="animation-name:show7330"><text x="30" y="300" textLength="228" lengthAdjust="spacingAndGlyphs"><tspan fill="#ff526e" font-weight="bold">pseudo-abdallah</tspan><tspan fill="#a0adbf">:~$ </tspan></text>
-<text x="258" y="300" fill="#f4f7fc" textLength="420" lengthAdjust="spacingAndGlyphs">github-stats --languages --by-bytes</text>
-<g class="cover" style="animation-name:type7680">
-  <rect x="258" y="279" width="422" height="27" fill="#090e17"/>
+<g style="animation-name:show4220"><text x="30" y="257" fill="#4be3ef">LayerOps/   StellarVision-AI/   AstroLearn/</text></g>
+<g style="animation-name:show4580"><text x="30" y="300" textLength="228" lengthAdjust="spacingAndGlyphs"><tspan fill="#ff526e" font-weight="bold">pseudo-abdallah</tspan><tspan fill="#a0adbf">:~$ </tspan></text>
+<text x="258" y="300" fill="#f4f7fc" textLength="312" lengthAdjust="spacingAndGlyphs">cat security/interests.txt</text>
+<g class="cover" style="animation-name:type4930">
+  <rect x="258" y="279" width="314" height="27" fill="#090e17"/>
   <rect x="258" y="283" width="11" height="21" fill="#4be3ef"/>
 </g></g>
-<g style="animation-name:show9835"><text x="30" y="330" fill="#4be3ef">Python 73.0%  ·  JavaScript 15.7%  ·  CSS 6.9%  ·  HTML 4.3%  ·  Other 0.1%</text></g>
-<g style="animation-name:show10195"><text x="30" y="373" fill="#4be3ef"><tspan fill="#ff526e" font-weight="bold">pseudo-abdallah</tspan><tspan fill="#a0adbf">:~$ </tspan><tspan class="cursor">█</tspan></text></g>
+<g style="animation-name:show6590"><text x="30" y="330" fill="#4be3ef">Defensive security / Network monitoring / Alert triage</text></g>
+<g style="animation-name:show6950"><text x="30" y="373" textLength="228" lengthAdjust="spacingAndGlyphs"><tspan fill="#ff526e" font-weight="bold">pseudo-abdallah</tspan><tspan fill="#a0adbf">:~$ </tspan></text>
+<text x="258" y="373" fill="#f4f7fc" textLength="288" lengthAdjust="spacingAndGlyphs">cat security/signals.txt</text>
+<g class="cover" style="animation-name:type7300">
+  <rect x="258" y="352" width="290" height="27" fill="#090e17"/>
+  <rect x="258" y="356" width="11" height="21" fill="#4be3ef"/>
+</g></g>
+<g style="animation-name:show8850"><text x="30" y="403" fill="#4be3ef">Failed login bursts / New devices / Unusual outbound traffic</text></g>
+<g style="animation-name:show9210"><text x="30" y="446" textLength="228" lengthAdjust="spacingAndGlyphs"><tspan fill="#ff526e" font-weight="bold">pseudo-abdallah</tspan><tspan fill="#a0adbf">:~$ </tspan></text>
+<text x="258" y="446" fill="#f4f7fc" textLength="384" lengthAdjust="spacingAndGlyphs">github-stats --public --no-forks</text>
+<g class="cover" style="animation-name:type9560">
+  <rect x="258" y="425" width="386" height="27" fill="#090e17"/>
+  <rect x="258" y="429" width="11" height="21" fill="#4be3ef"/>
+</g></g>
+<g style="animation-name:show11550"><text x="30" y="476" fill="#4be3ef">5 public projects   |   9 commits across projects   |   5 languages</text></g>
+<g style="animation-name:show11910"><text x="30" y="519" textLength="228" lengthAdjust="spacingAndGlyphs"><tspan fill="#ff526e" font-weight="bold">pseudo-abdallah</tspan><tspan fill="#a0adbf">:~$ </tspan></text>
+<text x="258" y="519" fill="#f4f7fc" textLength="420" lengthAdjust="spacingAndGlyphs">github-stats --languages --by-bytes</text>
+<g class="cover" style="animation-name:type12260">
+  <rect x="258" y="498" width="422" height="27" fill="#090e17"/>
+  <rect x="258" y="502" width="11" height="21" fill="#4be3ef"/>
+</g></g>
+<g style="animation-name:show14415"><text x="30" y="549" fill="#4be3ef">Python 73.0%  ·  JavaScript 15.7%  ·  CSS 6.9%  ·  HTML 4.3%  ·  Other 0.1%</text></g>
+<g style="animation-name:show14775"><text x="30" y="592" textLength="228" lengthAdjust="spacingAndGlyphs"><tspan fill="#ff526e" font-weight="bold">pseudo-abdallah</tspan><tspan fill="#a0adbf">:~$ </tspan></text>
+<text x="258" y="592" fill="#f4f7fc" textLength="228" lengthAdjust="spacingAndGlyphs">decrypt mission.enc</text>
+<g class="cover" style="animation-name:type15125">
+  <rect x="258" y="571" width="230" height="27" fill="#090e17"/>
+  <rect x="258" y="575" width="11" height="21" fill="#4be3ef"/>
+</g></g>
+<g class="mix" aria-hidden="true" style="animation-name:mix0"><text x="30" y="622" fill="#4be3ef"><tspan fill="#a0adbf">0F#*9 71+%XA0F#*9 71+%XA0F *9371+ XA0F *9371+%X</tspan></text></g>
+<g class="mix" aria-hidden="true" style="animation-name:mix1"><text x="30" y="622" fill="#4be3ef">Bui<tspan fill="#a0adbf">%3 %3F%3F%3F%3 %3F%3F%3 %3F%3F 3F%3 %3F%3F%3</tspan></text></g>
+<g class="mix" aria-hidden="true" style="animation-name:mix2"><text x="30" y="622" fill="#4be3ef">Build <tspan fill="#a0adbf">7%0*7%0*7%0 7%0*7%0* %0*7%0 7%0* %0*7%0*7</tspan></text></g>
+<g class="mix" aria-hidden="true" style="animation-name:mix3"><text x="30" y="622" fill="#4be3ef">Build inte<tspan fill="#a0adbf">*FA%13* A%13*FA% 3*FA%1 *FA% 3*FA%13*</tspan></text></g>
+<g class="mix" aria-hidden="true" style="animation-name:mix4"><text x="30" y="622" fill="#4be3ef">Build intelli<tspan fill="#a0adbf">03X* F7A9%#10 X*+F7A %#10 X*+F7A9%</tspan></text></g>
+<g class="mix" aria-hidden="true" style="animation-name:mix5"><text x="30" y="622" fill="#4be3ef">Build intelligen<tspan fill="#a0adbf">% %%%%%%%% %%%%%% %%%% %%%%%%%%</tspan></text></g>
+<g class="mix" aria-hidden="true" style="animation-name:mix6"><text x="30" y="622" fill="#4be3ef">Build intelligent sy<tspan fill="#a0adbf">7F+*X3 1#%9A7 +*X3 1#%9A7F+</tspan></text></g>
+<g class="mix" aria-hidden="true" style="animation-name:mix7"><text x="30" y="622" fill="#4be3ef">Build intelligent syste<tspan fill="#a0adbf">*31 AF*31% F*31 AF*31%AF</tspan></text></g>
+<g class="mix" aria-hidden="true" style="animation-name:mix8"><text x="30" y="622" fill="#4be3ef">Build intelligent systems.<tspan fill="#a0adbf"> %7*0%7 0%7* %7*0%7*0</tspan></text></g>
+<g class="mix" aria-hidden="true" style="animation-name:mix9"><text x="30" y="622" fill="#4be3ef">Build intelligent systems. Sec<tspan fill="#a0adbf">%F3 F3%F %F3%F3%F</tspan></text></g>
+<g class="mix" aria-hidden="true" style="animation-name:mix10"><text x="30" y="622" fill="#4be3ef">Build intelligent systems. Secure<tspan fill="#a0adbf"> 39*# 0AX%+173</tspan></text></g>
+<g class="mix" aria-hidden="true" style="animation-name:mix11"><text x="30" y="622" fill="#4be3ef">Build intelligent systems. Secure wh<tspan fill="#a0adbf">*% %*%*%*%*</tspan></text></g>
+<g class="mix" aria-hidden="true" style="animation-name:mix12"><text x="30" y="622" fill="#4be3ef">Build intelligent systems. Secure what m<tspan fill="#a0adbf">0F#*937</tspan></text></g>
+<g class="mix" aria-hidden="true" style="animation-name:mix13"><text x="30" y="622" fill="#4be3ef">Build intelligent systems. Secure what matt<tspan fill="#a0adbf">%3F%</tspan></text></g>
+<g style="animation-name:show17800"><text x="30" y="622" fill="#4be3ef">Build intelligent systems. Secure what matters.</text></g>
+<g style="animation-name:show18160"><text x="30" y="665" fill="#4be3ef"><tspan fill="#ff526e" font-weight="bold">pseudo-abdallah</tspan><tspan fill="#a0adbf">:~$ </tspan><tspan class="cursor">█</tspan></text></g>
 </g>
-<text x="30" y="415" fill="#9bacc3" style="font-size:15px">Default branch commits by all authors · Excludes forks and the profile repository</text>
+<text x="30" y="707" fill="#9bacc3" style="font-size:15px">Default branch commits by all authors · Excludes forks and the profile repository</text>
 </svg>

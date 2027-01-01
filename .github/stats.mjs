@@ -31,17 +31,21 @@ if (sizes.size>4) top.push(['Other',total-top.reduce((sum,[,n])=>sum+n,0)]);
 const escape = s => s.replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;');
 const langs = top.map(([name,bytes]) => name + ' ' + (100*bytes/total).toFixed(1) + '%');
 const lines = [
+  ['whoami', 'Abdallah Abdelmonem Ibrahim / Computer Engineering / AI / Cybersecurity'],
+  ['cat awards.txt', 'Best Robust Model Award — Gulf Bank Datathon 2026'],
+  ['ls projects/', 'LayerOps/   StellarVision-AI/   AstroLearn/'],
   ['cat security/interests.txt', 'Defensive security / Network monitoring / Alert triage'],
   ['cat security/signals.txt', 'Failed login bursts / New devices / Unusual outbound traffic'],
   ['github-stats --public --no-forks',
     `${projects.length} public projects   |   ${commits} commits across projects   |   ${sizes.size} languages`],
-  ['github-stats --languages --by-bytes', langs.join('  ·  ')]
+  ['github-stats --languages --by-bytes', langs.join('  ·  ')],
+  ['decrypt mission.enc', 'Build intelligent systems. Secure what matters.', 1400]
 ];
 const prompt = '<tspan fill="#ff526e" font-weight="bold">pseudo-abdallah</tspan><tspan fill="#a0adbf">:~$ </tspan>';
 const rows = [], animations = [];
 const cell = 12, commandX = 30 + 'pseudo-abdallah:~$ '.length * cell;
 const keyMs = 55, pauseMs = 350, responseMs = 230, nextMs = 360;
-const cycle = lines.reduce((t,[cmd]) => t + pauseMs + cmd.length*keyMs + responseMs + nextMs, 6000);
+const cycle = lines.reduce((t,[cmd,,effect=0]) => t + pauseMs + cmd.length*keyMs + responseMs + nextMs + effect, 6000);
 const at = ms => (100*ms/cycle).toFixed(5) + '%';
 let time = 0;
 let y = 81;
@@ -52,7 +56,7 @@ function reveal(content, ms) {
   animations.push(`@keyframes ${id} { 0% { opacity:0 } ${at(ms)},100% { opacity:1 } }`);
   return `<g style="animation-name:${id}">${content}</g>`;
 }
-for (const [command,result] of lines) {
+for (const [command,result,effect=0] of lines) {
   const start = time + pauseMs, end = start + command.length*keyMs;
   const output = end + responseMs, width = command.length * cell;
   const id = 'type' + start;
@@ -69,6 +73,19 @@ for (const [command,result] of lines) {
   <rect x="${commandX}" y="${y-17}" width="11" height="21" fill="#4be3ef"/>
 </g>`, time));
   y += 30;
+  if (effect) {
+    // Decorative frames use deterministic symbols so the weekly build is stable.
+    const symbols = '01#%9A7F+*X3';
+    const frames = 14;
+    for (let i=0; i<frames; i++) {
+      const cut = Math.floor(result.length*i/frames);
+      const tail = [...result.slice(cut)].map((c,j) =>
+        c===' ' ? c : symbols[(j*7+i*3+j*i)%symbols.length]).join('');
+      const from = at(output + effect*i/frames), to = at(output + effect*(i+1)/frames);
+      animations.push(`@keyframes mix${i} { 0% {opacity:0} ${from} {opacity:1} ${to},100% {opacity:0} }`);
+      rows.push(`<g class="mix" aria-hidden="true" style="animation-name:mix${i}"><text x="30" y="${y}" fill="#4be3ef">${escape(result.slice(0,cut))}<tspan fill="#a0adbf">${tail}</tspan></text></g>`);
+    }
+  }
   const outputLines = [];
   const words = result.split(' ');
   let part = '';
@@ -81,9 +98,9 @@ for (const [command,result] of lines) {
   }
   outputLines.push(part);
   rows.push(reveal(outputLines.map((line,i) =>
-    `<text x="30" y="${y+i*28}" fill="#4be3ef">${escape(line)}</text>`).join('\n'), output));
+    `<text x="30" y="${y+i*28}" fill="#4be3ef">${escape(line)}</text>`).join('\n'), output + effect));
   y += 43 + (outputLines.length-1)*28;
-  time = output + nextMs;
+  time = output + effect + nextMs;
 }
 rows.push(reveal(`<text x="30" y="${y}" fill="#4be3ef">${prompt}<tspan class="cursor">█</tspan></text>`,time));
 y += 28;
@@ -93,10 +110,10 @@ const svg = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 ${height}
 <desc id="details">${escape(lines.map(line=>line[1]).join('. '))}</desc>
 <style>
   text { font-family: Consolas, "DejaVu Sans Mono", monospace; font-size: 20px; white-space: pre; }
-  .cover { display:none }
+  .cover, .mix { display:none }
   @media (prefers-reduced-motion: no-preference) {
     .session g { animation-duration:${cycle}ms; animation-iteration-count:infinite; animation-timing-function:step-end }
-    .cover { display:inline }
+    .cover, .mix { display:inline }
     .cursor { animation: pulse 1.05s step-end infinite }
   }
   ${animations.join('\n  ')}
