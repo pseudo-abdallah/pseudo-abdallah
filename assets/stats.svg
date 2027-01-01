@@ -16,15 +16,15 @@
 <circle cx="74" cy="23" r="7" fill="#4be3ef"/>
 <text x="520" y="29" text-anchor="middle" fill="#b5c3d7" style="font-size:16px">~/profile  —  cybersecurity &amp; GitHub stats</text>
 <g class="session" xml:space="preserve">
-<text x="30" y="81" fill="#f4f7fc" style="animation-delay:0.00s"><tspan fill="#ff526e" font-weight="bold">abdallah@github</tspan><tspan fill="#a0adbf">:~$ </tspan>cat security/interests.txt</text>
+<text x="30" y="81" fill="#f4f7fc" style="animation-delay:0.00s"><tspan fill="#ff526e" font-weight="bold">pseudo-abdallah@github</tspan><tspan fill="#a0adbf">:~$ </tspan>cat security/interests.txt</text>
 <text x="30" y="111" fill="#4be3ef" style="animation-delay:0.46s">Defensive security / Network monitoring / Alert triage</text>
-<text x="30" y="154" fill="#f4f7fc" style="animation-delay:0.92s"><tspan fill="#ff526e" font-weight="bold">abdallah@github</tspan><tspan fill="#a0adbf">:~$ </tspan>cat security/signals.txt</text>
+<text x="30" y="154" fill="#f4f7fc" style="animation-delay:0.92s"><tspan fill="#ff526e" font-weight="bold">pseudo-abdallah@github</tspan><tspan fill="#a0adbf">:~$ </tspan>cat security/signals.txt</text>
 <text x="30" y="184" fill="#4be3ef" style="animation-delay:1.38s">Failed login bursts / New devices / Unusual outbound traffic</text>
-<text x="30" y="227" fill="#f4f7fc" style="animation-delay:1.84s"><tspan fill="#ff526e" font-weight="bold">abdallah@github</tspan><tspan fill="#a0adbf">:~$ </tspan>github-stats --public --no-forks</text>
+<text x="30" y="227" fill="#f4f7fc" style="animation-delay:1.84s"><tspan fill="#ff526e" font-weight="bold">pseudo-abdallah@github</tspan><tspan fill="#a0adbf">:~$ </tspan>github-stats --public --no-forks</text>
 <text x="30" y="257" fill="#4be3ef" style="animation-delay:2.30s">5 public projects   |   9 commits across projects   |   5 languages</text>
-<text x="30" y="300" fill="#f4f7fc" style="animation-delay:2.76s"><tspan fill="#ff526e" font-weight="bold">abdallah@github</tspan><tspan fill="#a0adbf">:~$ </tspan>github-stats --languages --by-bytes</text>
+<text x="30" y="300" fill="#f4f7fc" style="animation-delay:2.76s"><tspan fill="#ff526e" font-weight="bold">pseudo-abdallah@github</tspan><tspan fill="#a0adbf">:~$ </tspan>github-stats --languages --by-bytes</text>
 <text x="30" y="330" fill="#4be3ef" style="animation-delay:3.22s">Python 73.0%  ·  JavaScript 15.7%  ·  CSS 6.9%  ·  HTML 4.3%  ·  Other 0.1%</text>
-<text x="30" y="373" fill="#4be3ef" style="animation-delay:3.68s"><tspan fill="#ff526e" font-weight="bold">abdallah@github</tspan><tspan fill="#a0adbf">:~$ </tspan><tspan class="cursor">█</tspan></text>
+<text x="30" y="373" fill="#4be3ef" style="animation-delay:3.68s"><tspan fill="#ff526e" font-weight="bold">pseudo-abdallah@github</tspan><tspan fill="#a0adbf">:~$ </tspan><tspan class="cursor">█</tspan></text>
 </g>
 <text x="30" y="415" fill="#9bacc3" style="font-size:15px">Default branch commits by all authors · Excludes forks and the profile repository</text>
 </svg>

@@ -37,7 +37,7 @@ const lines = [
     `${projects.length} public projects   |   ${commits} commits across projects   |   ${sizes.size} languages`],
   ['github-stats --languages --by-bytes', langs.join('  ·  ')]
 ];
-const prompt = '<tspan fill="#ff526e" font-weight="bold">abdallah@github</tspan><tspan fill="#a0adbf">:~$ </tspan>';
+const prompt = '<tspan fill="#ff526e" font-weight="bold">pseudo-abdallah@github</tspan><tspan fill="#a0adbf">:~$ </tspan>';
 const rows = [];
 let y = 81;
 function row(content, color, gap) {
