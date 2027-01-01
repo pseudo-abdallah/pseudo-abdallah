@@ -2,7 +2,7 @@
   <img src="assets/header.svg" width="100%" alt="Abdallah Abdelmonem Ibrahim — Computer Engineering, Applied AI and Cybersecurity">
 </p>
 
-I build software for 3D print farms and train models to find patterns in financial data and night-sky images. I’m especially interested in how those models behave when conditions change, from noisier images to unfamiliar transaction patterns.
+I’m interested in defensive security, particularly network monitoring and alert triage. One question I want to explore is how to spot unusual activity in network traffic without overwhelming analysts with false alarms.
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=py,pytorch,sklearn,js,html,css,sqlite,git,github" width="480" alt="Python, PyTorch, scikit-learn, JavaScript, HTML, CSS, SQLite, Git and GitHub">
